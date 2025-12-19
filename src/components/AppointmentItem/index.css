@@ -1,0 +1,42 @@
+/* Write your CSS here */
+.appointment-item {
+  list-style-type: none;
+  border: 1px solid #d3d3d3;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.title-star-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.appointment-title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #1e293b;
+  margin: 0;
+}
+
+.star-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.star-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.appointment-date {
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+}
